@@ -1,0 +1,39 @@
+name: Smart Kitchen CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    - name: Login to Docker Hub
+      uses: docker/login-action@v2
+      with:
+        username: ${{ secrets.DOCKER_USERNAME }}
+        password: ${{ secrets.DOCKER_PASSWORD }}
+
+    - name: Build Docker Image
+      run: docker build -t harshadarajudeo/smart-kitchen:latest .
+
+    - name: Push Docker Image
+      run: docker push harshadarajudeo/smart-kitchen:latest
+
+    - name: Configure AWS Credentials
+      uses: aws-actions/configure-aws-credentials@v2
+      with:
+        aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        aws-region: ${{ secrets.AWS_REGION }}
+
+    - name: Update Kubeconfig
+      run: aws eks update-kubeconfig --name smart-kitchen-cluster --region ${{ secrets.AWS_REGION }}
+
+    - name: Deploy to EKS
+      run: kubectl apply -f k8s/
