@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Cloud Kitchen</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="{% static 'kitchen/css/style.css' %}">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<h1 class="logo">☕ Smart Cloud Kitchen</h1>
+
+<nav>
+
+<a href="/">Home</a>
+<a href="/menu/">Menu</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+
+<a href="/cart/">
+Cart <span id="cart-count" class="cart-badge">0</span>
+</a>
+
+</nav>
+
+</header>
+
+
+{% block content %}
+{% endblock %}
+
+
+<footer>
+
+<p>© 2026 Smart Cloud Kitchen</p>
+<p>Fresh food delivered fast</p>
+
+</footer>
+
+
+<div id="toast" class="toast"></div>
+
+<script src="{% static 'kitchen/js/cart.js' %}"></script>
+
+</body>
+</html>

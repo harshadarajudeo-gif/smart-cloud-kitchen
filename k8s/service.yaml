@@ -3,9 +3,10 @@ kind: Service
 metadata:
   name: smart-kitchen-service
 spec:
-  type: LoadBalancer
+  type: NodePort
   selector:
     app: smart-kitchen
   ports:
-    - port: 80
-      targetPort: 8000
+  - port: 80
+    targetPort: 8000
+    nodePort: 30007

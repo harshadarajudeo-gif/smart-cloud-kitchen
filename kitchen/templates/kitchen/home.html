@@ -1,0 +1,68 @@
+{% extends 'kitchen/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero-image">
+
+<img src="{% static 'kitchen/images/hero-coffee.jpg' %}">
+
+<div class="hero-text">
+
+<h2>Welcome to Smart Cloud Kitchen</h2>
+
+<p>Fresh café food delivered straight to your door.</p>
+
+<a href="/menu/" class="btn">Explore Menu</a>
+
+</div>
+
+</section>
+
+
+<section class="features">
+
+<div class="feature">
+<h3>☕ Fresh Coffee</h3>
+<p>Premium roasted coffee beans brewed perfectly.</p>
+</div>
+
+<div class="feature">
+<h3>🍝 Café Style Food</h3>
+<p>Pasta, breads and snacks made fresh.</p>
+</div>
+
+<div class="feature">
+<h3>🚀 Fast Delivery</h3>
+<p>Hot meals delivered quickly.</p>
+</div>
+
+</section>
+
+
+<section class="tiffin-section">
+
+<img src="{% static 'kitchen/images/tiffin-service.jpg' %}">
+
+<div class="tiffin-text">
+
+<h2>Student Tiffin Service</h2>
+
+<p>
+Affordable daily tiffin services for students and working professionals.
+Healthy home-style meals delivered on time.
+</p>
+
+<ul>
+
+<li>Lunch & Dinner Plans</li>
+<li>Monthly Packages</li>
+<li>Healthy Home Style Food</li>
+
+</ul>
+
+</div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,94 @@
+{% extends 'kitchen/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2 class="menu-title">Our Café Menu</h2>
+
+
+<h3 class="category">Starters</h3>
+
+<div class="menu-container">
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/samosa.jpg' %}">
+<h4>Mini Samosa</h4>
+<p>₹40</p>
+<button onclick="addToCart('Mini Samosa',40)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/fries.jpg' %}">
+<h4>French Fries</h4>
+<p>₹70</p>
+<button onclick="addToCart('French Fries',70)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/garlic_bread.jpg' %}">
+<h4>Garlic Bread</h4>
+<p>₹60</p>
+<button onclick="addToCart('Garlic Bread',60)">Add to Cart</button>
+</div>
+
+</div>
+
+
+
+<h3 class="category">Veg Tiffin</h3>
+
+<div class="menu-container">
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/veg_thali.jpg' %}">
+<h4>Veg Thali</h4>
+<p>₹120</p>
+<button onclick="addToCart('Veg Thali',120)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/paneer_curry.jpg' %}">
+<h4>Paneer Curry</h4>
+<p>₹140</p>
+<button onclick="addToCart('Paneer Curry',140)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/dal_rice.jpg' %}">
+<h4>Dal Rice</h4>
+<p>₹90</p>
+<button onclick="addToCart('Dal Rice',90)">Add to Cart</button>
+</div>
+
+</div>
+
+
+
+<h3 class="category">Non-Veg Tiffin</h3>
+
+<div class="menu-container">
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/chicken_thali.jpg' %}">
+<h4>Chicken Thali</h4>
+<p>₹180</p>
+<button onclick="addToCart('Chicken Thali',180)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/egg_curry.jpg' %}">
+<h4>Egg Curry</h4>
+<p>₹130</p>
+<button onclick="addToCart('Egg Curry',130)">Add to Cart</button>
+</div>
+
+<div class="menu-card">
+<img src="{% static 'kitchen/images/menu/chicken_biryani.jpg' %}">
+<h4>Chicken Biryani</h4>
+<p>₹200</p>
+<button onclick="addToCart('Chicken Biryani',200)">Add to Cart</button>
+</div>
+
+</div>
+
+{% endblock %}

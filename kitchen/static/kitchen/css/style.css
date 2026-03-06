@@ -1,0 +1,410 @@
+/* GLOBAL */
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+background:#f5f5f5;
+color:#333;
+line-height:1.6;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+background:#2c2c2c;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff7a00;
+}
+
+
+/* CART COUNT BADGE */
+
+.cart-badge{
+background:#ff7a00;
+color:white;
+border-radius:50%;
+padding:3px 8px;
+font-size:12px;
+margin-left:5px;
+}
+
+
+/* HERO IMAGE SECTION */
+
+.hero-image{
+position:relative;
+width:100%;
+overflow:hidden;
+}
+
+.hero-image img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+
+.hero-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:rgba(0,0,0,0.55);
+color:white;
+padding:30px;
+border-radius:8px;
+text-align:center;
+}
+
+.hero-text h2{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:15px;
+}
+
+
+/* BUTTON */
+
+.btn{
+background:#ff7a00;
+color:white;
+padding:12px 20px;
+text-decoration:none;
+border-radius:6px;
+display:inline-block;
+font-weight:bold;
+transition:0.3s;
+border:none;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#e56700;
+}
+
+
+/* FEATURES SECTION */
+
+.features{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.feature{
+background:white;
+padding:25px;
+width:220px;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+
+/* TIFFIN SERVICE */
+
+.tiffin-section{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+padding:50px;
+flex-wrap:wrap;
+background:white;
+}
+
+.tiffin-section img{
+width:350px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.tiffin-text{
+max-width:500px;
+}
+
+.tiffin-text h2{
+font-size:28px;
+margin-bottom:15px;
+}
+
+
+/* MENU */
+
+.menu-title{
+text-align:center;
+margin-top:30px;
+font-size:32px;
+font-weight:bold;
+}
+
+.category{
+margin-left:40px;
+margin-top:40px;
+font-size:24px;
+font-weight:bold;
+color:#444;
+}
+
+
+/* MENU GRID */
+
+.menu-container{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+padding:30px;
+justify-content:center;
+}
+
+
+/* MENU CARD */
+
+.menu-card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.menu-card:hover{
+transform:translateY(-5px) scale(1.02);
+box-shadow:0 6px 18px rgba(0,0,0,0.2);
+}
+
+
+/* MENU ITEM IMAGE */
+
+.menu-card img{
+width:100%;
+height:140px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.menu-card h4{
+margin:10px 0;
+}
+
+.menu-card p{
+font-weight:bold;
+}
+
+
+/* MENU BUTTON */
+
+.menu-card button{
+background:#ff7a00;
+color:white;
+border:none;
+padding:10px 14px;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+transition:0.3s;
+}
+
+.menu-card button:hover{
+background:#e56700;
+}
+
+
+/* CART TABLE */
+
+table{
+width:80%;
+margin:30px auto;
+border-collapse:collapse;
+background:white;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+table th,
+table td{
+border:1px solid #ddd;
+padding:12px;
+text-align:center;
+}
+
+table th{
+background:#f3f3f3;
+font-weight:bold;
+}
+
+
+/* CART TOTAL */
+
+#cart-total{
+text-align:center;
+margin-top:20px;
+font-size:22px;
+font-weight:bold;
+}
+
+
+/* CHECKOUT PAGE */
+
+.checkout-container{
+max-width:500px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.checkout-container h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.checkout-container label{
+font-weight:bold;
+display:block;
+margin-top:10px;
+}
+
+
+/* ORDER SUCCESS PAGE */
+
+.success-box{
+text-align:center;
+padding:60px;
+background:white;
+max-width:500px;
+margin:60px auto;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.success-box h2{
+color:green;
+margin-bottom:15px;
+}
+
+
+/* FORM */
+
+form{
+max-width:420px;
+margin:40px auto;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+input,
+textarea,
+select{
+width:100%;
+padding:10px;
+margin-bottom:12px;
+border-radius:5px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#2c2c2c;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:60px;
+}
+
+
+/* TOAST POPUP (ITEM ADDED MESSAGE) */
+
+.toast{
+position:fixed;
+bottom:30px;
+right:30px;
+background:#333;
+color:white;
+padding:12px 20px;
+border-radius:6px;
+opacity:0;
+transform:translateY(20px);
+transition:0.3s;
+z-index:999;
+}
+
+.toast.show{
+opacity:1;
+transform:translateY(0);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+align-items:flex-start;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero-text{
+width:90%;
+}
+
+.menu-container{
+flex-direction:column;
+align-items:center;
+}
+
+.features{
+flex-direction:column;
+align-items:center;
+}
+
+.tiffin-section{
+flex-direction:column;
+text-align:center;
+}
+
+table{
+width:95%;
+}
+
+}
